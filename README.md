@@ -1,7 +1,6 @@
-# Projet TP Git
+ # Projet TP Git
 
-**GROUPE 3
-**
+**Nom du projet: Projet de diana célia et lina - Groupe 3**
 
 Bienvenue dans ce petit TP Git.
 
