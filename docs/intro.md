@@ -6,4 +6,4 @@ c'est une belle journée
 GIT
 crée par Lnus Torvald en 2005
 on a des repertoires multiples
-autonomie
+permet autonomie
