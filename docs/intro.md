@@ -1,3 +1,9 @@
 # Introduction
 
-Ceci est une documentation simple. Vous devez compléter ce fichier dans un ticket.
+Bonjour, aujourd'hui c'est jeudi.
+c'est une belle journée
+
+GIT
+crée par Lnus Torvald en 2005
+on a des repertoires multiples
+autonomie
