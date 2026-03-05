@@ -1,6 +1,6 @@
 # Projet TP Git
 
-**GROUPE 3
+**GROUPE 3. 
 **
 
 Bienvenue dans ce petit TP Git.
